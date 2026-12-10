@@ -1,0 +1,30 @@
+*.iml
+.gradle/
+/local.properties
+.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+keystore.properties
+*.jks
+*.keystore
+/dist/*.db
+
+# 本地构建产物与缓存
+/.kotlin/
+**/build/
+/captures/
+.externalNativeBuild
+.cxx
+
+# WorkBuddy 内部数据（含工作日志与凭据，绝不入库）
+.workbuddy/
+
+# 本地截图与 AI 生成样张（非源码）
+.shots/
+
+# 交付 APK（源码仓库只放代码，安装包走 Release）
+/dist/*.apk
